@@ -19,13 +19,20 @@ $$
 
 If steps $a$ and $b$ arrive simultaneously from the left and right, respectively, superpose their outgoing contributions.
 
-$$
-\begin{pmatrix}V_{\leftarrow}\\ V_{\rightarrow}\end{pmatrix}
-=
-\begin{pmatrix}\Gamma_{12}&\tau_{21}\\
-\tau_{12}&\Gamma_{21}\end{pmatrix}
-\begin{pmatrix}a\\b\end{pmatrix}.
-$$
+```math
+\begin{pmatrix}
+V_{\leftarrow} \\
+V_{\rightarrow}
+\end{pmatrix}
+= \begin{pmatrix}
+\Gamma_{12} & \tau_{21} \\
+\tau_{12} & \Gamma_{21}
+\end{pmatrix}
+\begin{pmatrix}
+a \\
+b
+\end{pmatrix}.
+```
 
 The junction voltage must be the same on both sides. Check that $a+V_{\leftarrow}=b+V_{\rightarrow}$.
 
